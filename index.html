@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santhosh S | Software &amp; Web Developer</title>
+    <meta name="description" content="Santhosh S — Frontend, backend and AI-focused software developer. Projects, certifications and contact.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700;800&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============ PRELOADER ============ -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-mark">SS</div>
+        <div class="preloader-bar"><span id="preloaderFill"></span></div>
+        <div class="preloader-count"><span id="preloaderPct">0</span>%</div>
+    </div>
+
+    <!-- ============ NAV ============ -->
+    <header>
+        <nav class="navbar">
+            <a href="#hero" class="logo">Santhosh<span> S</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#tools">Tools</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <div class="live-clock" id="liveClock">00:00:00</div>
+                <a href="#contact" class="btn nav-cta">Hire Me</a>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header> 
+
+    <!-- ============ HERO ============ -->
+    <section id="hero" class="hero">
+        <div class="hero-layout">
+            <div class="hero-container">
+                <span class="badge"><span class="badge-dot"></span> Available for new roles</span>
+
+                <h1>SANTHOSH <span class="outline-text"> S</span></h1>
+                <p class="hero-role">Web Developer &amp; AI-curious Builder</p>
+
+                <p class="hero-desc">I craft responsive, pixel-considered frontends and pair them with backends
+                    that hold up — blending clean UI with FastAPI, Python and a growing interest in applied AI.</p>
+
+                <div class="hero-btns">
+                    <a href="#projects" class="btn primary-btn">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn secondary-btn">Hire Me</a>
+                    <a href="assets/resume.pdf" download class="btn ghost-btn"><i class="fa-solid fa-file-arrow-down"></i> Resume</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat"><span class="stat-num">1+</span><span class="stat-label">Years Learning</span></div>
+                    <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Projects Built</span></div>
+                    <div class="stat"><span class="stat-num">8</span><span class="stat-label">Certifications</span></div>
+                </div>
+            </div>
+
+            <div class="hero-image-box">
+                <div class="hero-glow"></div>
+                <div class="image-wrapper">
+                    <img src="assets/profile.jpg" alt="Santhosh S" class="profile-img">
+                </div>
+                <div class="float-badge badge-top"><i class="fa-solid fa-wand-magic-sparkles"></i> UI Focused Dev</div>
+                <div class="float-badge badge-bottom"><i class="fa-solid fa-bolt"></i> Fast &amp; Reliable</div>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-cue"><span>Scroll</span><i class="fa-solid fa-chevron-down"></i></a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="about-section reveal">
+        <span class="eyebrow">01 — About</span>
+        <h2 class="section-title">Who I Am</h2>
+
+        <div class="about-layout">
+            <p class="about-lead">I'm an IT graduate who builds things end to end — responsive interfaces on the
+                front, solid APIs on the back, and applied AI wherever it earns its place. I care about UI that
+                feels considered and systems that don't fall over under real use.</p>
+
+            <div class="skill-chip-row">
+                <span>HTML/CSS</span><span>JavaScript</span><span>React</span><span>Python</span>
+                <span>FastAPI</span><span>MongoDB</span><span>Figma</span><span>Git &amp; GitHub</span>
+            </div>
+        </div>
+
+        <div class="about-cards">
+            <div class="about-card">
+                <div class="about-icon">🎯</div>
+                <h3>Frontend &amp; AI Integration</h3>
+                <p>Building responsive, component-driven interfaces and pairing them with AI-assisted features that
+                    make everyday workflows faster.</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon">⚙️</div>
+                <h3>Backend Systems</h3>
+                <p>Designing dependable APIs with FastAPI and Python, backed by MongoDB — built to hold data and
+                    logic without surprises.</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon">📈</div>
+                <h3>Curiosity &amp; Growth</h3>
+                <p>Always exploring new tools and approaches — from cloud fundamentals to blockchain — to keep
+                    growing technically and professionally.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="projects-section reveal">
+        <span class="eyebrow">02 — Projects</span>
+        <h2 class="section-title">Featured Work</h2>
+
+        <div class="project-list">
+
+            <!-- Project 1 -->
+            <article class="project-card">
+                <div class="project-media">
+                    <div class="slider">
+
+                        <img src="assets/sweet-heaven.png" class="project-img active">
+                        <img src="assets/sweet-heaven2.png" class="project-img">
+                        <img src="assets/sweet-heaven3.png" class="project-img">
+                        <img src="assets/sweet-heaven4.png" class="project-img">
+
+                    </div>
+                <div class="project-info">
+                    <span class="project-number">01</span>
+                    <h3>Sweet Heaven — Interactive Bakery Layout</h3>
+                    <p>A fully respsonsive storefront frontend built with semantic, modular styling and DOM-driven
+                        interactive layout elements.</p>
+                    <div class="project-tags">
+                        <span>Frontend</span><span>Web App</span><span>UI/UX</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/santhoshsankar-15" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source</a>
+                        <a href="https://santhoshsankar-15.github.io/sweetheaven/" target="_blank" rel="noopener">Live Site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card reverse">
+                <div class="project-media">
+                    <div class="slider">
+
+                        <img src="assets/project2-1.jpeg" class="project-img active">
+                        <img src="assets/project2-1.jpeg" class="project-img">
+                        <img src="assets/project2-3.jpeg" class="project-img">
+                        <img src="assets/project2-3 (1).jpeg" class="project-img">
+
+                    </div>
+                <div class="project-info">
+                    <span class="project-number">02</span>
+                    <h3>Smart Print AI — Automation Engine</h3>
+                    <p>An intelligence-driven print platform with NLP-based document classification, FastAPI
+                        middleware, secure auth, and MongoDB storage.</p>
+                    <div class="project-tags">
+                        <span>AI</span><span>FastAPI</span><span>Automation</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/santhoshsankar-15" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS MARQUEE ============ -->
+    <section id="certifications" class="cert-section reveal">
+        <span class="eyebrow">03 — Certifications</span>
+        <h2 class="section-title">Verified Learning</h2>
+    </section>
+
+    <div class="marquee-row">
+        <div class="marquee-track" id="certTrack">
+            <div class="cert-tile"><img src="assets/fullstack-cert.png" alt="Full Stack Certificate"><span>Full Stack Development — Datanerdz.AI</span></div>
+            <div class="cert-tile"><img src="assets/mobile-cert.png" alt="Mobile App Certificate"><span>Mobile App Development — Datanerdz.AI</span></div>
+            <div class="cert-tile"><img src="assets/datamining-cert.png" alt="Data Mining Certificate"><span>Intro to Data Mining — Infosys</span></div>
+            <div class="cert-tile"><img src="assets/ai-cert.png" alt="IBM AI Certificate"><span>Getting Started with AI — IBM</span></div>
+            <div class="cert-tile"><img src="assets/cyber-cert.png" alt="Cyber Security Certificate"><span>Cyber Security Program — NIT Trichy</span></div>
+            <div class="cert-tile"><img src="assets/blockchain-cert.png" alt="Blockchain Certificate"><span>Blockchain &amp; Applications — NPTEL</span></div>
+            <div class="cert-tile"><img src="assets/aws-cert.png" alt="AWS Certificate"><span>AWS Technical Essentials — AWS</span></div>
+            <div class="cert-tile"><img src="assets/ibm-analytics-cert.png" alt="IBM Analytics Certificate"><span>Intro to Data Analytics — IBM</span></div>
+            <!-- duplicate set for seamless loop -->
+            <div class="cert-tile"><img src="assets/fullstack-cert.png" alt=""><span>Full Stack Development — Datanerdz.AI</span></div>
+            <div class="cert-tile"><img src="assets/mobile-cert.png" alt=""><span>Mobile App Development — Datanerdz.AI</span></div>
+            <div class="cert-tile"><img src="assets/datamining-cert.png" alt=""><span>Intro to Data Mining — Infosys</span></div>
+            <div class="cert-tile"><img src="assets/ai-cert.png" alt=""><span>Getting Started with AI — IBM</span></div>
+            <div class="cert-tile"><img src="assets/cyber-cert.png" alt=""><span>Cyber Security Program — NIT Trichy</span></div>
+            <div class="cert-tile"><img src="assets/blockchain-cert.png" alt=""><span>Blockchain &amp; Applications — NPTEL</span></div>
+            <div class="cert-tile"><img src="assets/aws-cert.png" alt=""><span>AWS Technical Essentials — AWS</span></div>
+            <div class="cert-tile"><img src="assets/ibm-analytics-cert.png" alt=""><span>Intro to Data Analytics — IBM</span></div>
+        </div>
+    </div>
+
+    <!-- ============ RECOGNITION TIMELINE ============ -->
+    <section id="recognition" class="recognition-section reveal">
+        <span class="eyebrow">04 — Recognition</span>
+        <h2 class="section-title">Awards</h2>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <span class="timeline-year">2023</span>
+                <h4>Best Innovator Award</h4>
+                <p>Recognized for innovative solutions framework deployment.</p>
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-year">2022</span>
+                <h4>Best Student Award</h4>
+                <p>Academic excellence and contribution recognition.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ TOOLS MARQUEE ============ -->
+    <section id="tools" class="tools-section reveal">
+        <span class="eyebrow">05 — Tools &amp; Tech</span>
+        <h2 class="section-title">What I Work With</h2>
+    </section>
+
+    <div class="marquee-row reverse-row">
+        <div class="marquee-track" id="toolTrack">
+            <div class="tool-tile"><i class="fa-brands fa-html5"></i><span>HTML5</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-css3-alt"></i><span>CSS3</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-react"></i><span>React</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-python"></i><span>Python</span></div>
+            <div class="tool-tile"><i class="fa-solid fa-bolt"></i><span>FastAPI</span></div>
+            <div class="tool-tile"><i class="fa-solid fa-leaf"></i><span>MongoDB</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-figma"></i><span>Figma</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-android"></i><span>Android Studio</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-aws"></i><span>AWS</span></div>
+            <!-- duplicate set for seamless loop -->
+            <div class="tool-tile"><i class="fa-brands fa-html5"></i><span>HTML5</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-css3-alt"></i><span>CSS3</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-react"></i><span>React</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-python"></i><span>Python</span></div>
+            <div class="tool-tile"><i class="fa-solid fa-bolt"></i><span>FastAPI</span></div>
+            <div class="tool-tile"><i class="fa-solid fa-leaf"></i><span>MongoDB</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-figma"></i><span>Figma</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-android"></i><span>Android Studio</span></div>
+            <div class="tool-tile"><i class="fa-brands fa-aws"></i><span>AWS</span></div>
+        </div>
+    </div>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="contact-section reveal">
+        <span class="eyebrow">06 — Contact</span>
+        <h2 class="section-title big">Let's Build<br>Something <span class="outline-text">Great.</span></h2>
+        <p class="contact-desc">Have a role or project in mind? Let's collaborate and create something worth
+            shipping.</p>
+
+        <div class="contact-links">
+            <a href="mailto:sangarsanthosh2005@gmail.com" class="contact-row">
+                <span><i class="fa-regular fa-envelope"></i> sangarsanthosh2005@gmail.com</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <button class="contact-row copy-btn" data-copy="+91 97886 31351" type="button">
+                <span><i class="fa-solid fa-phone"></i> +91 97886 31351</span>
+                <i class="fa-solid fa-arrow-right"></i>
+                <span class="copy-feedback">Copied</span>
+            </button>
+            <a href="https://linkedin.com/in/santhosh-s15" target="_blank" rel="noopener" class="contact-row">
+                <span><i class="fa-brands fa-linkedin-in"></i> linkedin.com/in/santhosh-s15</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="social-links">
+            <a href="https://github.com/santhoshsankar-15" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/in/santhosh-s15" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://instagram.com/_elegant._.boy._" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Santhosh S — Crafted with intent ✦ Web Developer</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
